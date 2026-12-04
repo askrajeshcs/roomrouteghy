@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T08:24:34.082Z",
+  "updatedAt": "2026-12-04T08:33:27.617Z",
   "sourceStatus": {
     "OLX": 0,
     "Housing.com": 0,
@@ -7,8 +7,27 @@
     "99acres": 0,
     "Facebook": 0
   },
-  "listingCount": 155,
+  "listingCount": 156,
   "listings": [
+    {
+      "id": "0fa09d542328ca",
+      "title": "1RK for rent",
+      "area": "Kahilipara",
+      "rent": 9000,
+      "rooms": "1 RK",
+      "bath": "1 bath",
+      "size": "",
+      "source": "Bricklet",
+      "sourceUrl": "https://bricklet.in/property/1rk-for-rent-2096",
+      "phone": "",
+      "lat": 26.1287,
+      "lng": 91.7529,
+      "note": "1RK for rent Home For Buyers For Tenants For Sellers Solutions Use the app Login Register Post Property Free DIRECT OWNER CONNECT Looking for the Owner's Direct Number? Your details are safe with Bricklet. We don't sell your contact information to brokers or t",
+      "posted": "Recently listed",
+      "status": "available",
+      "firstSeen": "2026-12-04T08:15:30.221Z",
+      "lastSeen": "2026-12-04T08:33:27.617Z"
+    },
     {
       "id": "556a6dee04fe01",
       "title": "2BHK for rent",
