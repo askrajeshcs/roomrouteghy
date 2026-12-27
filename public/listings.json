@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T23:43:12.549Z",
+  "updatedAt": "2026-12-27T14:11:00.523Z",
   "sourceStatus": {
     "OLX": 0,
     "Housing.com": 0,
@@ -7,8 +7,27 @@
     "99acres": 0,
     "Facebook": 0
   },
-  "listingCount": 186,
+  "listingCount": 187,
   "listings": [
+    {
+      "id": "8b34f62cde5b1c",
+      "title": "1bhk for rent",
+      "area": "Ganeshguri",
+      "rent": 10000,
+      "rooms": "1 BHK",
+      "bath": "1 bath",
+      "size": "",
+      "source": "Bricklet",
+      "sourceUrl": "https://bricklet.in/property/1bhk-for-rent-2231",
+      "phone": "",
+      "lat": 26.1495,
+      "lng": 91.7867,
+      "note": "1bhk for rent Home For Buyers For Tenants For Sellers Solutions Use the app Login Register Post Property Free DIRECT OWNER CONNECT Looking for the Owner's Direct Number? Your details are safe with Bricklet. We don't sell your contact information to brokers or ",
+      "posted": "Recently listed",
+      "status": "available",
+      "firstSeen": "2026-12-27T14:04:59.341Z",
+      "lastSeen": "2026-12-27T14:11:00.523Z"
+    },
     {
       "id": "3b7c177f8a5d91",
       "title": "3RK for rent",
